@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.pyc
+.env
+backups/
+tests/
+*.log
+*.db
+*.lock
